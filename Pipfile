@@ -1,0 +1,23 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+langchain = "*"
+langchain-groq = "*"
+fastapi = "*"
+uvicorn = "*"
+langchain-community = "*"
+streamlit = "*"
+pypdf = "*"
+dotenv = "*"
+pdf2image = "*"
+langchain-google-genai = "*"
+google-genai = "*"
+python-multipart = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
